@@ -1,0 +1,40 @@
+{
+  "repos": [
+    {
+      "name": "agent-research-docs",
+      "path": "/home/hermoine/agent-research-docs",
+      "origin": "git@github.com:johveg/agent-research-docs.git",
+      "head": "621abfe5327b3d8a89e887ddb3fbae830476d2f9"
+    },
+    {
+      "name": "agent-research-event-bus",
+      "path": "/home/hermoine/agent-research-event-bus",
+      "origin": "git@github.com:johveg/agent-research-event-bus.git",
+      "head": "3d5005eb298c787f2e9ae6065711624f4e3cef5f"
+    },
+    {
+      "name": "agent-research-web-source",
+      "path": "/home/hermoine/agent-research-web-source",
+      "origin": "git@github.com:johveg/agent-research-web-source.git",
+      "head": "116a397269bfbafb5bdecc8ba742c99874f9beaa"
+    },
+    {
+      "name": "agent-research-linkedin-source",
+      "path": "/home/hermoine/agent-research-linkedin-source",
+      "origin": "git@github.com:johveg/agent-research-linkedin-source.git",
+      "head": "e6b75f1a6c33def73b815cc3ec81c092a3196aea"
+    },
+    {
+      "name": "agent-research-ops-config",
+      "path": "/home/hermoine/agent-research-ops-config",
+      "origin": "git@github.com:johveg/agent-research-ops-config.git",
+      "head": "6e154745e36825b7a1fad243e717fda80d3182d8"
+    },
+    {
+      "name": "agent-research-book-pipeline",
+      "path": "/home/hermoine/agent-research-book-pipeline",
+      "origin": "git@github.com:johveg/agent-research-book-pipeline.git",
+      "head": "bb26ef9c25899d4620f2358dd86cf6dad4ef7982"
+    }
+  ]
+}

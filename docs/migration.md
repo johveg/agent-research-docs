@@ -21,3 +21,9 @@ Old paths should temporarily point to new paths:
 /home/hermoine/hermes-ops-config -> /home/hermoine/agent-research-ops-config
 /home/hermoine/terefohealreboa -> /home/hermoine/agent-research-book-pipeline
 ```
+
+## Migration execution status
+
+The GitHub repos have been renamed to the `agent-research-*` convention. Local checkouts have been moved to the new paths with legacy symlinks left in place for compatibility. Event bus, source capture repos, ops config, and selected book-pipeline operational paths have been updated to use the new names.
+
+Keep compatibility symlinks until multiple daily harvests have completed successfully.
