@@ -1,0 +1,270 @@
+{
+  "subject_count": 20,
+  "subjects": {
+    "openclaw-hermes": {
+      "enabled": true,
+      "output_namespace": "openclaw-hermes",
+      "queries": {
+        "web": "\"OpenClaw\" \"Hermes\"",
+        "linkedin": "\"openclaw\" \"hermes\""
+      },
+      "tags": [
+        "openclaw",
+        "hermes",
+        "ai-agents"
+      ]
+    },
+    "citation-pipeline": {
+      "enabled": true,
+      "output_namespace": "citation-pipeline",
+      "queries": {
+        "web": "\"citation pipeline\" OR \"citation verification\" OR \"evidence pipeline\" \"AI agents\"",
+        "linkedin": "\"citation pipeline\" OR \"citation verification\" OR \"evidence pipeline\" \"AI agents\""
+      },
+      "tags": [
+        "citations",
+        "evidence",
+        "research",
+        "agents"
+      ]
+    },
+    "red-team-review": {
+      "enabled": true,
+      "output_namespace": "red-team-review",
+      "queries": {
+        "web": "\"red team review\" OR \"AI red teaming\" OR \"LLM red team\" agents",
+        "linkedin": "\"red team review\" OR \"AI red teaming\" OR \"LLM red team\" agents"
+      },
+      "tags": [
+        "red-team",
+        "safety",
+        "evaluation",
+        "agents"
+      ]
+    },
+    "autonomous-research-pipeline": {
+      "enabled": true,
+      "output_namespace": "autonomous-research-pipeline",
+      "queries": {
+        "web": "\"autonomous research\" OR \"research agent\" OR \"AI research pipeline\"",
+        "linkedin": "\"autonomous research\" OR \"research agent\" OR \"AI research pipeline\""
+      },
+      "tags": [
+        "research",
+        "automation",
+        "agents"
+      ]
+    },
+    "ai-coding-agents": {
+      "enabled": true,
+      "output_namespace": "ai-coding-agents",
+      "queries": {
+        "web": "\"AI coding agent\" OR \"coding agent\" OR \"software engineering agent\"",
+        "linkedin": "\"AI coding agent\" OR \"coding agent\" OR \"software engineering agent\""
+      },
+      "tags": [
+        "coding",
+        "software-engineering",
+        "agents"
+      ]
+    },
+    "local-ai-agents": {
+      "enabled": true,
+      "output_namespace": "local-ai-agents",
+      "queries": {
+        "web": "\"local AI agent\" OR \"local LLM agent\" OR \"on-device AI agent\"",
+        "linkedin": "\"local AI agent\" OR \"local LLM agent\" OR \"on-device AI agent\""
+      },
+      "tags": [
+        "local-ai",
+        "local-llm",
+        "agents"
+      ]
+    },
+    "enterprise-ai-agents": {
+      "enabled": true,
+      "output_namespace": "enterprise-ai-agents",
+      "queries": {
+        "web": "\"enterprise AI agents\" OR \"enterprise agentic AI\" OR \"AI agents for enterprise\"",
+        "linkedin": "\"enterprise AI agents\" OR \"enterprise agentic AI\" OR \"AI agents for enterprise\""
+      },
+      "tags": [
+        "enterprise",
+        "agentic-ai",
+        "agents"
+      ]
+    },
+    "human-approval-workflow": {
+      "enabled": true,
+      "output_namespace": "human-approval-workflow",
+      "queries": {
+        "web": "\"human approval workflow\" OR \"human in the loop\" \"AI agents\" OR \"approval gate\" agents",
+        "linkedin": "\"human approval workflow\" OR \"human in the loop\" \"AI agents\" OR \"approval gate\" agents"
+      },
+      "tags": [
+        "human-in-the-loop",
+        "approval",
+        "governance",
+        "agents"
+      ]
+    },
+    "multi-agent-workflows": {
+      "enabled": true,
+      "output_namespace": "multi-agent-workflows",
+      "queries": {
+        "web": "\"multi-agent workflow\" OR \"multi agent system\" OR \"agent orchestration\"",
+        "linkedin": "\"multi-agent workflow\" OR \"multi agent system\" OR \"agent orchestration\""
+      },
+      "tags": [
+        "multi-agent",
+        "orchestration",
+        "workflows"
+      ]
+    },
+    "mcp-tools": {
+      "enabled": true,
+      "output_namespace": "mcp-tools",
+      "queries": {
+        "web": "\"MCP tools\" OR \"Model Context Protocol\" OR \"MCP server\" agents",
+        "linkedin": "\"MCP tools\" OR \"Model Context Protocol\" OR \"MCP server\" agents"
+      },
+      "tags": [
+        "mcp",
+        "tools",
+        "model-context-protocol",
+        "agents"
+      ]
+    },
+    "local-first-agents": {
+      "enabled": true,
+      "output_namespace": "local-first-agents",
+      "queries": {
+        "web": "\"local-first agents\" OR \"local first AI\" OR \"offline AI agents\"",
+        "linkedin": "\"local-first agents\" OR \"local first AI\" OR \"offline AI agents\""
+      },
+      "tags": [
+        "local-first",
+        "offline",
+        "privacy",
+        "agents"
+      ]
+    },
+    "browser-agents": {
+      "enabled": true,
+      "output_namespace": "browser-agents",
+      "queries": {
+        "web": "\"browser agent\" OR \"web automation agent\" OR \"AI browser\"",
+        "linkedin": "\"browser agent\" OR \"web automation agent\" OR \"AI browser\""
+      },
+      "tags": [
+        "browser",
+        "web-automation",
+        "agents"
+      ]
+    },
+    "desktop-ai-agents": {
+      "enabled": true,
+      "output_namespace": "desktop-ai-agents",
+      "queries": {
+        "web": "\"desktop AI agent\" OR \"desktop agent\" OR \"AI desktop assistant\"",
+        "linkedin": "\"desktop AI agent\" OR \"desktop agent\" OR \"AI desktop assistant\""
+      },
+      "tags": [
+        "desktop",
+        "assistant",
+        "agents"
+      ]
+    },
+    "computer-use-agents": {
+      "enabled": true,
+      "output_namespace": "computer-use-agents",
+      "queries": {
+        "web": "\"computer use agents\" OR \"computer-use model\" OR \"computer control agent\"",
+        "linkedin": "\"computer use agents\" OR \"computer-use model\" OR \"computer control agent\""
+      },
+      "tags": [
+        "computer-use",
+        "desktop-control",
+        "agents"
+      ]
+    },
+    "self-improving-agents": {
+      "enabled": true,
+      "output_namespace": "self-improving-agents",
+      "queries": {
+        "web": "\"self-improving agents\" OR \"self improving AI agent\" OR \"agent self improvement\"",
+        "linkedin": "\"self-improving agents\" OR \"self improving AI agent\" OR \"agent self improvement\""
+      },
+      "tags": [
+        "self-improvement",
+        "learning",
+        "agents"
+      ]
+    },
+    "vibe-coding": {
+      "enabled": true,
+      "output_namespace": "vibe-coding",
+      "queries": {
+        "web": "\"vibe coding\" OR \"AI-assisted coding\" OR \"prompt-driven development\"",
+        "linkedin": "\"vibe coding\" OR \"AI-assisted coding\" OR \"prompt-driven development\""
+      },
+      "tags": [
+        "vibe-coding",
+        "coding",
+        "software-development"
+      ]
+    },
+    "source-registry": {
+      "enabled": true,
+      "output_namespace": "source-registry",
+      "queries": {
+        "web": "\"source registry\" \"AI agents\" OR \"agent source registry\" OR \"tool registry\" agents",
+        "linkedin": "\"source registry\" \"AI agents\" OR \"agent source registry\" OR \"tool registry\" agents"
+      },
+      "tags": [
+        "source-registry",
+        "tool-registry",
+        "agents"
+      ]
+    },
+    "observability-for-agents": {
+      "enabled": true,
+      "output_namespace": "observability-for-agents",
+      "queries": {
+        "web": "\"agent observability\" OR \"observability for AI agents\" OR \"LLM observability\" agents",
+        "linkedin": "\"agent observability\" OR \"observability for AI agents\" OR \"LLM observability\" agents"
+      },
+      "tags": [
+        "observability",
+        "monitoring",
+        "agents"
+      ]
+    },
+    "agent-runtime-security": {
+      "enabled": true,
+      "output_namespace": "agent-runtime-security",
+      "queries": {
+        "web": "\"agent runtime security\" OR \"AI agent security\" OR \"secure agent runtime\"",
+        "linkedin": "\"agent runtime security\" OR \"AI agent security\" OR \"secure agent runtime\""
+      },
+      "tags": [
+        "security",
+        "runtime",
+        "agents"
+      ]
+    },
+    "application-security": {
+      "enabled": true,
+      "output_namespace": "application-security",
+      "queries": {
+        "web": "\"application security\" \"AI agents\" OR \"AppSec\" \"AI agents\" OR \"secure AI applications\"",
+        "linkedin": "\"application security\" \"AI agents\" OR \"AppSec\" \"AI agents\" OR \"secure AI applications\""
+      },
+      "tags": [
+        "application-security",
+        "appsec",
+        "security"
+      ]
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "repos": [
+    {
+      "old_name": "ops-event-bus",
+      "new_name": "agent-research-event-bus",
+      "old_path": "/home/hermoine/ops-event-bus",
+      "new_path": "/home/hermoine/agent-research-event-bus",
+      "role": "Durable OPS event bus, source fan-out, source completion join, corpus.ready emission"
+    },
+    {
+      "old_name": "openclaw-hermes-web-watch",
+      "new_name": "agent-research-web-source",
+      "old_path": "/home/hermoine/openclaw-hermes-web-watch",
+      "new_path": "/home/hermoine/agent-research-web-source",
+      "role": "Public web/Brave subject capture source"
+    },
+    {
+      "old_name": "linkedin-24h-watch",
+      "new_name": "agent-research-linkedin-source",
+      "old_path": "/home/hermoine/linkedin-24h-watch",
+      "new_path": "/home/hermoine/agent-research-linkedin-source",
+      "role": "LinkedIn persistent-browser subject capture source"
+    },
+    {
+      "old_name": "hermes-ops-config",
+      "new_name": "agent-research-ops-config",
+      "old_path": "/home/hermoine/hermes-ops-config",
+      "new_path": "/home/hermoine/agent-research-ops-config",
+      "role": "Hermes ops profile scripts, cron snapshots, deployment/sync config"
+    },
+    {
+      "old_name": "terefohealreboa",
+      "new_name": "agent-research-book-pipeline",
+      "old_path": "/home/hermoine/terefohealreboa",
+      "new_path": "/home/hermoine/agent-research-book-pipeline",
+      "role": "Corpus-to-book production pipeline, publication gates, approval workflow"
+    }
+  ]
+}

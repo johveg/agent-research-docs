@@ -1,0 +1,10 @@
+flowchart TD
+  A[daily_harvest.requested] --> B[request_source_captures]
+  B --> C[web.harvest]
+  B --> D[linkedin.harvest]
+  C --> E[web source_harvest.completed]
+  D --> F[linkedin source_harvest.completed]
+  E --> G[daily_harvest_join]
+  F --> G
+  G --> H[corpus.ready]
+  H --> I[book pipeline]
